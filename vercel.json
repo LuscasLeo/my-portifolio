@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/privacy",
+      "has": [{ "type": "host", "value": "stickerstudio.luscasleo.dev" }],
+      "destination": "/stickerstudio/privacy/index.html"
+    }
+  ]
+}
